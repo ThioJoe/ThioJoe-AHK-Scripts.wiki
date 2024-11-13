@@ -1,5 +1,6 @@
 Welcome to the AHK-Scripts wiki!
 
+# Explorer Dialog Path Selector
 ## "Eventually Planned" Feature Ideas:
 - Favorites list of paths that are always pinned
 - "Conditional" favorites that only show up when a condition is met, like:
