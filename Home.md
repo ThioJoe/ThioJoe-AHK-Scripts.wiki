@@ -1,4 +1,4 @@
-Welcome to the AHK-Scripts wiki!
+Currently there's only one script but I'll probably add more little ones as I make them. They probably won't all be as big as Explorer Dialog Path Selector, and might even be individual utility functions and stuff.
 
 # Explorer Dialog Path Selector
 ## "Eventually Planned" Feature Ideas:
