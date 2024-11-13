@@ -15,3 +15,4 @@ Currently there's only one script but I'll probably add more little ones as I ma
 ## Possible Feature Ideas:
 - More modular logic for getting the lists of paths to make it easier to add functions to support other file managers
 - Option to parse all open windows' title bars for paths then include them in the menu too
+- Get paths from clipboard history items and include those in the list
